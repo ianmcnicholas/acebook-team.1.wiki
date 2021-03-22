@@ -1,0 +1,1 @@
+This is a test page to see how a wiki works.
